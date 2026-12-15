@@ -2,9 +2,11 @@
 
 <img src="src/app/icon.svg" alt="Muditya Raghav" width="88" height="88" />
 
-<h1>Muditya Raghav — Portfolio</h1>
+<h1>Muditya Raghav · Engineering portfolio</h1>
 
-**Source for [mudityaraghav.vercel.app](https://mudityaraghav.vercel.app) — a statically rendered, single-page backend engineering portfolio built on Next.js 16 and React 19.**
+**A statically rendered Next.js portfolio with a typed project catalog. One TypeScript module supplies the project cards and contact links.**
+
+[Open portfolio](https://mudityaraghav.vercel.app) · [Project data](src/data/portfolio.ts) · [Résumé PDF](public/assets/MudityaRaghav-Backend-Developer-Resume.pdf)
 
 <p>
 <img src="https://img.shields.io/badge/Next.js-16-black.svg" alt="Next.js 16" />
