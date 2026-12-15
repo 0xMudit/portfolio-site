@@ -58,7 +58,7 @@ export const projects: Project[] = [
     stack: ["Go", "PostgreSQL", "Redis", "Docker"],
     image: "/assets/clara.png",
     imageAlt: "Clara Network simulator interface showing authorization and ledger activity",
-    demo: "https://clara-network.vercel.app",
+    demo: "/lab/index.html?project=clara",
     repo: "https://github.com/0xMudit/clara-card-network",
   },
   {
